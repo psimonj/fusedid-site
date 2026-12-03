@@ -2,7 +2,7 @@
 
 > AI that comes to work.
 
-FUSED ID Pty Ltd is an Australian AI services business based in Keysborough, Melbourne. FUSED builds and manages AI colleagues around real business work, with workflow design, an AI workplace and the specialist capability each role needs. Outputs include enquiry replies, research, review-ready drafts, current records and agreed routine actions. Customers can choose a standalone workflow in their own suitable AI tools, a FUSED-managed workplace or a separately licensed workplace on their own infrastructure.
+FUSED ID Pty Ltd develops the FUSED Workplace, an Australian software product for teams working with AI colleagues. Based in Keysborough, Melbourne, FUSED builds Cloud Colleagues that customers can teach, connect to their tools and give responsibility for recurring work. Outputs include enquiry replies, research, review-ready drafts, current records and agreed routine actions. Customers can choose a standalone workflow in their own suitable AI tools, a FUSED-managed workplace or a separately licensed workplace on their own infrastructure.
 
 The workplace brings together business knowledge, skills, connections, communication channels, controlled file access and work coordination. A managed plan adds ongoing operation, maintenance and reviewed improvement. People can email a colleague, message it in Teams or use a supported AI platform such as ChatGPT or Claude through an agreed connection. Website chat is another channel. Compatibility, provider requirements, identity and permissions are confirmed before connecting.
 
@@ -12,6 +12,8 @@ The workplace brings together business knowledge, skills, connections, communica
 - [Discovery & Workflow Design](https://fusedid.com/discovery.html): define the work, sources, human decisions and acceptance checks before building.
 - [Self-hosted AI Workplace](https://fusedid.com/self-hosted-ai.html): a perpetual software licence, supported infrastructure and operator handover.
 - [AI Website Design & Management](https://fusedid.com/ai-website-design.html): visual website design, Shopify stores, new builds or existing-site improvements, supported by customer chat and a Web Growth Architect.
+
+- [AI for manufacturing](https://fusedid.com/ai-for-manufacturing.html): worked examples of a quote handover, drawing revision checks and follow-up on repeat quality issues.
 
 ## Specialist AI colleagues
 
@@ -28,7 +30,7 @@ A standard colleague starts with one focused workflow. Specialist services add d
 
 [Pricing](https://fusedid.com/pricing.html): all published prices AUD ex GST. Small is $450/month with $2,700 one-off standard setup. The first three workplace subscription months are included from go-live; normal workplace billing begins in month four. These introductory terms do not make specialist services or third-party charges complimentary.
 
-Small includes one scoped AI colleague, website chat, core SharePoint/Teams/Outlook and supported AI-platform connections, one additional standard external connection, an agreed AI processing allowance, weekly knowledge refresh, monthly skills review and technical assistance. Setup configures and tests the agreed standard role and includes one hour of online team training. Every AI workplace package includes Starter Discovery & Design in its setup. Managed packages cover one focused workflow per included colleague, with agreed sources, permissions and acceptance checks. Self-hosted deployment covers the first colleague and additional setup stated in the quote. Comprehensive discovery starts from $8,000 AUD ex GST, quoted based on scope. Bespoke pilots, substantial development and specialist integrations are quoted separately. Medium and Large add capacity, with pricing and implementation scoped privately.
+Small includes one scoped AI colleague, website chat, core SharePoint/Teams/Outlook and supported AI-platform connections, one additional standard external connection, an agreed AI processing allowance, weekly knowledge refresh, monthly skills review and technical assistance. Setup configures and tests the agreed standard role and includes one hour of online onboarding for the team. Every AI workplace package includes Starter Discovery & Design in its setup. Managed packages cover one focused workflow per included colleague, with agreed sources, permissions and acceptance checks. Self-hosted deployment covers the first colleague and additional setup stated in the quote. Comprehensive discovery starts from $8,000 AUD ex GST, quoted based on scope. Bespoke pilots, substantial development and specialist integrations are quoted separately. Medium and Large add capacity, with pricing and implementation scoped privately.
 
 A customer's AI subscription covers work performed by that platform. FUSED-run work uses the agreed workplace processing allowance. Required Microsoft, AI-platform and other third-party licences remain separate. The connection catalogue shows possibilities to scope, not a claim that every integration is prebuilt or vendor-certified.
 
@@ -71,6 +73,8 @@ Self-hosting provides control over the environment, internal IT alignment and ch
 ## Knowledge, control and ownership
 
 [FUSED Intelligence](https://fusedid.com/intelligence.html) keeps knowledge with sources, reasons and history. Confirmed feedback can improve customer knowledge; changes to skills and workflows are reviewed and tested before release. Learning does not mean retraining a public foundation model and never expands permissions.
+
+[Two-way learning in the FUSED Workplace](https://fusedid.com/intelligence.html#two-way-learning) explains 2LMS (Two-Way Learning Management System), the learning foundation of the FUSED Workplace. People teach Cloud Colleagues using owner-confirmed guidance and check it on fresh work. Personalised coaching for people by Cloud Colleagues is in development. A worked sales example shows how either direction can uncover a gap in the team’s guidance.
 
 Customers keep their knowledge, outputs, tailored workflows and agreed customer-specific skills, including agreed improvements. Export formats and handover are confirmed upfront. FUSED retains its reusable platform and methods. Managed operation, connections and improvement end with the service; retained customer material remains theirs. Running the FUSED software independently requires a perpetual licence and supported deployment.
 

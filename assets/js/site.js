@@ -1,6 +1,6 @@
 (function () {
   var chat = document.createElement('script');
-  chat.src = 'https://d3gko252da1h6s.cloudfront.net/widget.js?skin=drawer';
+  chat.src = 'https://d3gko252da1h6s.cloudfront.net/widget.js?skin=drawer&brand=ff8c32&radius=28&attention=bounce-half-page';
   chat.async = true;
   document.body.appendChild(chat);
 

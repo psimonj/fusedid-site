@@ -1,4 +1,10 @@
 (function () {
+  var chat = document.createElement('script');
+  chat.src = 'https://d3gko252da1h6s.cloudfront.net/widget.js?skin=drawer';
+  chat.async = true;
+  document.body.appendChild(chat);
+
+  
   document.documentElement.classList.remove('no-js');
 
   var yearNodes = document.querySelectorAll('[data-current-year]');
